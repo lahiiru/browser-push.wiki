@@ -3,11 +3,10 @@
 ## Introduction
  This repository contains and explains necessary steps to configure web push notifications for your webapp on Safari and [Push API](https://w3c.github.io/push-api/) supported browsers as listed below: 
  
+ * Safari 10+
  * Chrome 49+
  * Firefox 52+
  * Opera 42+
- * Safari +
-
  ---
 This tutorial uses Java in Back-end and JavaScript in front-end. IntelliJ IDEA configured for Java, Maven and PHP is recommended to use for this tutorial. Source code can be downloaded from top of this site. The code is written for demonstration purpose and you have to learn and modify the code to use in your production environment.  Follow the steps below to configure web push notifications.
 
