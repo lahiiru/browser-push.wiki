@@ -7,7 +7,8 @@
  * Chrome 49+
  * Firefox 52+
  * Opera 42+
- ---
+
+---
 This tutorial uses Java in Back-end and JavaScript in front-end. IntelliJ IDEA configured for Java, Maven and PHP is recommended to use for this tutorial. Source code can be downloaded from top of this site. The code is written for demonstration purpose and you have to learn and modify the code to use in your production environment.  Follow the steps below to configure web push notifications.
 
 ## What is a web push notification?
