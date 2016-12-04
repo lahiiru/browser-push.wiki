@@ -1,18 +1,23 @@
+## 2. Sending push notifications to subscribed users
 
----
-## 2. Sending push notifications for subscribed users
-
-Open the project in IntelliJ IDEA.
 
 ### Guide lines
 
-1. Navigate to **universal_web_notification_sender** project. Set previously generated (in Step 1.1) server keys in `PushServerVars.java`.
-2. Add your subscriptions in `Sender.java` as follows.
+1. Navigate to **universal_web_notification_sender** project. Set previously generated ([in Step 1.1](#guide-lines)) server keys as below.
+
+    ```java
+// universal_web_notification_sender/src/main/java/info/wearetrying/PushServerVars.java
+static final String VAPID_PUBLIC_KEY = "put-the-public-key-here";
+static final String VAPID_PRIVATE_KEY = "put-the-private-key-here";
+```
+
+2. Add your subscriptions in `Sender.java` as below.
 
     ```java
 PushSubscription nonSuffariSubscription = new PushSubscription( "subscriptionJson" )
 String suffariSubscription = "subscriptionToken";
 ```
+
 3. Sample notification should be delivered to your browser when you run `Sender.java` class.
 
 **If you need to send notifications to Safari browser, following additional steps are needed.**
@@ -27,9 +32,12 @@ openssl pkcs12 -export -in apn_developer_identity.pem -inkey private_key_noenc.p
 ```
 
 2. Place your **apn_developer_identity.p12** in **universal_web_notification_sender** project root.
+
 3. Change your certificate passkey in `private static void sendToSafari()` method in `Sender.java` class.
+
 4. Uncomment `sendToSafari(safariSubscription, safariPayload);` line    
 in `public static void main(String[] args)` method in `Sender.java` class.
+
 3. Sample notification should be delivered to your Safari when you run `Sender.java` class.
 
 ### References
